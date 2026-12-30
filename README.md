@@ -1,1 +1,1 @@
-<img src="stats.svg?v=1798643542" alt="GitHub activity for K-NANOG" width="100%">
+<img src="stats.svg?v=1798665937" alt="GitHub activity for K-NANOG" width="100%">
